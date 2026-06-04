@@ -1,6 +1,0 @@
-"OrderID,Date,Warehouse,City,DeliveryTimeDays,Cost,Status,DistanceKM"
-"1001,2026-01-01,W1,Columbus,2,50,Delivered,120"
-"1002,2026-01-02,W2,Cincinnati,4,80,Delayed,300"
-"1003,2026-01-03,W1,Dayton,1,40,Delivered,80"
-"1004,2026-01-04,W3,Toledo,3,70,Delivered,200"
-"1005,2026-01-05,W2,Columbus,5,90,Delayed,350"
